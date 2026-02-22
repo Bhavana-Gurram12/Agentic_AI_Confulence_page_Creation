@@ -1,0 +1,13 @@
+# Teams Bot Requirements
+flask==2.3.3
+botbuilder-core==4.15.0
+botbuilder-schema==4.15.0
+requests==2.31.0
+
+# Your existing requirements
+google-generativeai
+pdfplumber
+pypdf
+pillow
+reportlab
+python-docx

@@ -1,0 +1,45 @@
+{
+  "$schema": "https://developer.microsoft.com/en-us/json-schemas/teams/v1.16/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.16",
+  "version": "1.0.0",
+  "id": "your-app-id-here",
+  "packageName": "com.yourcompany.documentbot",
+  "developer": {
+    "name": "Your Company",
+    "websiteUrl": "https://yourcompany.com",
+    "privacyUrl": "https://yourcompany.com/privacy",
+    "termsOfUseUrl": "https://yourcompany.com/terms"
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "name": {
+    "short": "Document to Confluence Bot",
+    "full": "AI Document Processor for Confluence"
+  },
+  "description": {
+    "short": "Upload documents and create Confluence pages automatically",
+    "full": "AI-powered bot that processes PDF/DOC/DOCX files, enhances them with grammar corrections, and creates formatted Confluence pages with images and tables preserved."
+  },
+  "accentColor": "#FFFFFF",
+  "bots": [
+    {
+      "botId": "your-app-id-here",
+      "scopes": [
+        "personal",
+        "team",
+        "groupchat"
+      ],
+      "supportsFiles": true,
+      "isNotificationOnly": false
+    }
+  ],
+  "permissions": [
+    "identity",
+    "messageTeamMembers"
+  ],
+  "validDomains": [
+    "your-bot-domain.com"
+  ]
+}
